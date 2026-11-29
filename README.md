@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/hero-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/hero-dark.svg?v=2" width="100%" alt="Muhammad Ahsan, Full Stack AI Engineer. Building production systems from interface to infrastructure." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/hero-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/hero-dark.svg?v=3" width="100%" alt="Muhammad Ahsan, Full Stack AI Engineer. Building production systems from interface to infrastructure." />
 </picture>
 
 [Portfolio](https://ahsanm.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammadahsanramzan/) &nbsp;·&nbsp; [Résumé](https://rxresu.me/muhammadahsan/muhammad-ahsan-full-stack-resume) &nbsp;·&nbsp; [Email](mailto:work.muhammadahsan@gmail.com)
@@ -10,22 +10,22 @@
 <br />
 
 <a href="https://ahsanm.dev/work/correspondence"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-corr-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/work-corr-dark.svg?v=2" width="100%" alt="Enterprise Correspondence Platform: letters, notes and tasks, seen only by the right people. A search request: search, load access grants, query with visibility filters, only permitted results. Opens the case study." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-corr-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/work-corr-dark.svg?v=3" width="100%" alt="Enterprise Correspondence Platform: letters, notes and tasks, seen only by the right people. A search request: search, load access grants, query with visibility filters, only permitted results. Opens the case study." />
 </picture></a>
 
 <br /><br />
 
 <a href="https://ahsanm.dev/work/ai-chat"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-chat-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/work-chat-dark.svg?v=2" width="100%" alt="Chat Platform: from the visitor's widget to the admin's phone. A frustrated visitor: message, detect frustration, raise an alert, send push, reach the admin. Opens the case study." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-chat-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/work-chat-dark.svg?v=3" width="100%" alt="Chat Platform: from the visitor's widget to the admin's phone. A frustrated visitor: message, detect frustration, raise an alert, send push, reach the admin. Opens the case study." />
 </picture></a>
 
 <br /><br />
 
 <a href="https://ahsanm.dev/work/integration"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-sync-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/work-sync-dark.svg?v=2" width="100%" alt="Enterprise Integration Platform: two systems, one calendar. Calls to ticketing: take the lock, fetch call records, queue new calls, pick up a call, write the phone call. Opens the case study." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-sync-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/work-sync-dark.svg?v=3" width="100%" alt="Enterprise Integration Platform: two systems, one calendar. Calls to ticketing: take the lock, fetch call records, queue new calls, pick up a call, write the phone call. Opens the case study." />
 </picture></a>
 
 <sub>Click a project for its case study.</sub>
@@ -33,22 +33,22 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/stack-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/stack-dark.svg?v=2" width="100%" alt="Stack: Backend, Gen AI, Frontend, Databases, Languages, Auth and Tools." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/stack-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/stack-dark.svg?v=3" width="100%" alt="Stack: Backend, Gen AI, Frontend, Databases, Languages, Auth and Tools." />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/experience-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/experience-dark.svg?v=2" width="100%" alt="Experience: BSc Software Engineering, then Full Stack Developer Intern at InterCraft, then Full Stack Engineer at IBS Digital." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/experience-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/experience-dark.svg?v=3" width="100%" alt="Experience: BSc Software Engineering, then Full Stack Developer Intern at InterCraft, then Full Stack Engineer at IBS Digital." />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/activity-light.svg?v=2" />
-  <img src="https://ahsanm.dev/readme/activity-dark.svg?v=2" width="100%" alt="Contribution activity over the last year, public and private work." />
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/activity-light.svg?v=3" />
+  <img src="https://ahsanm.dev/readme/activity-dark.svg?v=3" width="100%" alt="Contribution activity over the last year, public and private work." />
 </picture>
 
 ### Writing
