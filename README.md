@@ -1,48 +1,66 @@
-### Hi, I'm Muhammad Ahsan 👋
+<div align="center">
 
-Full Stack Engineer building production systems from interface to infrastructure — session security, search infra, event-driven pipelines, and the React/Next.js surfaces on top of them.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/hero-light.svg?v=1" />
+  <img src="https://ahsanm.dev/readme/hero-dark.svg?v=1" width="100%" alt="Muhammad Ahsan, Full Stack AI Engineer. Building production systems from interface to infrastructure." />
+</picture>
 
-- 💼 Full Stack Engineer @ [IBS Digital](https://ibsdigital.io/)
-- 🔧 Recent focus: BFF session security (OAuth PKCE + Redis), Elasticsearch search with document-level RBAC, RabbitMQ event pipelines, and embeddable AI chat widgets
-- 📚 Currently learning: System Design
-- 🌱 BS Software Engineering, PMAS Arid Agriculture University — 3.95/4.0 CGPA
-- 📫 Reach me at **work.muhammadahsan@gmail.com**
-- 🌐 [Portfolio](https://muhammadahsanmirza.me/) | [LinkedIn](https://www.linkedin.com/in/muhammadahsanramzan/) | [dev.to](https://dev.to/muhammadahsanmirza)
+[Portfolio](https://ahsanm.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammadahsanramzan/) &nbsp;·&nbsp; [dev.to](https://dev.to/muhammadahsanmirza) &nbsp;·&nbsp; [Résumé](https://rxresu.me/muhammadahsan/muhammad-ahsan-full-stack-resume) &nbsp;·&nbsp; [Email](mailto:work.muhammadahsan@gmail.com)
 
-### Daily.dev
+</div>
 
-<a href="https://app.daily.dev/muhammadahsanmirza"><img src="https://api.daily.dev/devcards/v2/hl2Lw4tWjUHx4KfLmYQXK.png?type=default&r=693" width="356" alt="Muhammad Ahsan's Dev Card"/></a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**At a glance**
 
-### Stack
+Full Stack AI Engineer at IBS Digital, Islamabad. I build the services behind enterprise products (Node.js and TypeScript, GraphQL, Redis, RabbitMQ, Elasticsearch) and the Next.js and React screens on top of them.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<sub>BS Software Engineering · 3.95 / 4.0 CGPA</sub>
 
-### Work you can't find on a repo
+</td>
+<td width="50%" valign="top">
 
-These are NDA/private client projects — no public code, so this is the only place they're visible:
+**Now**
 
-- **Enterprise Correspondence Platform** — document-level RBAC search on Elasticsearch with circuit-breaker degradation, BFF session security (OAuth PKCE + Redis), and a Lexical-based editor with inline AI actions and a Copilot document chat.
-- **AI Chat Platform & Analytics Dashboard** — multi-tenant embeddable chat widget (SolidJS, SSE streaming, RAG + agentic tool calls) with a Next.js analytics dashboard and a Firebase push-notification system.
+- **Shipping** production systems at IBS Digital
+- **Building** a RAG system from scratch: LangGraph, Qdrant, guardrails, evals
+- **Writing** about what breaks in production, on [dev.to](https://dev.to/muhammadahsanmirza)
 
-*Public work is pinned below.*
+</td>
+</tr>
+</table>
 
-### GitHub stats
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/work-light.svg?v=1" />
+  <img src="https://ahsanm.dev/readme/work-dark.svg?v=1" width="100%" alt="Work: three company systems in production, each shown with one real request through its architecture." />
+</picture>
 
-![GitHub Stats](https://github-readme-stats-sigma-coral-25.vercel.app/api?username=muhammadahsanmirza&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats-sigma-coral-25.vercel.app/api/top-langs/?username=muhammadahsanmirza&theme=tokyonight&hide_border=true&layout=compact)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><strong>Enterprise Correspondence Platform</strong><br /><sub>Letters, notes and tasks, seen only by the right people.</sub><br /><a href="https://ahsanm.dev/work/correspondence">Read the case study →</a></td>
+<td width="33%" valign="top"><strong>Chat Platform</strong><br /><sub>From the visitor’s widget to the admin’s phone.</sub><br /><a href="https://ahsanm.dev/work/ai-chat">Read the case study →</a></td>
+<td width="33%" valign="top"><strong>Enterprise Integration Platform</strong><br /><sub>Two systems, one calendar.</sub><br /><a href="https://ahsanm.dev/work/integration">Read the case study →</a></td>
+</tr>
+</table>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/stack-light.svg?v=1" />
+  <img src="https://ahsanm.dev/readme/stack-dark.svg?v=1" width="100%" alt="Stack: Backend, Gen AI, Frontend, Databases, Languages, Auth and Tools." />
+</picture>
 
-### Latest from the blog
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/experience-light.svg?v=1" />
+  <img src="https://ahsanm.dev/readme/experience-dark.svg?v=1" width="100%" alt="Experience: BSc Software Engineering, then Full Stack Developer Intern at InterCraft, then Full Stack Engineer at IBS Digital." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/activity-light.svg?v=1" />
+  <img src="https://ahsanm.dev/readme/activity-dark.svg?v=1" width="100%" alt="Contribution activity over the last year, public and private work." />
+</picture>
+
+### Writing
 
 <!-- BLOG-POST-LIST:START -->
 - [When One Line of Code Works Everywhere - Except Behind CloudFront](https://dev.to/muhammadahsanmirza/when-one-line-of-code-works-everywhere-except-behind-cloudfront-4hek)
@@ -51,3 +69,16 @@ These are NDA/private client projects — no public code, so this is the only pl
 - [Frontend Isn&#39;t Just UI](https://dev.to/muhammadahsanmirza/frontend-isnt-just-ui-289d)
 - [🌀 Vibe Coding: Hype, Help, or Something In Between?](https://dev.to/muhammadahsanmirza/vibe-coding-hype-help-or-something-in-between-27ce)
 <!-- BLOG-POST-LIST:END -->
+
+<sub>Updated automatically from [dev.to](https://dev.to/muhammadahsanmirza) · also on [daily.dev](https://app.daily.dev/muhammadahsanmirza)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ahsanm.dev/readme/contact-light.svg?v=1" />
+  <img src="https://ahsanm.dev/readme/contact-dark.svg?v=1" width="100%" alt="Contact: Let’s build something useful together. Open to select opportunities." />
+</picture>
+
+<div align="center">
+
+[work.muhammadahsan@gmail.com](mailto:work.muhammadahsan@gmail.com) &nbsp;·&nbsp; [ahsanm.dev](https://ahsanm.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammadahsanramzan/) &nbsp;·&nbsp; [GitHub](https://github.com/muhammadahsanmirza) &nbsp;·&nbsp; [dev.to](https://dev.to/muhammadahsanmirza) &nbsp;·&nbsp; [daily.dev](https://app.daily.dev/muhammadahsanmirza)
+
+</div>
